@@ -101,12 +101,12 @@
                 }
 
                 // =========================================================================
-                // 3. DISTRIBUSI HALAMAN SESUAI ROLE KASTA BACKEND
+                // 3. DISTRIBUSI HALAMAN SESUAI BACKEND
                 // =========================================================================
                 if (data.user.role === 'dokter') {
                     window.location.href = './dashboard-dokter.html';
                 } else if (data.user.role === 'resepsionis') {
-                    window.location.href = './dashboard-pasien.html'; // Lempar ke dashboard utama
+                    window.location.href = './dashboard-pasien.html';
                 } else {
                     window.location.href = './dashboard-pasien.html';
                 }
